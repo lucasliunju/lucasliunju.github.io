@@ -1,185 +1,275 @@
-﻿
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<!doctype html>
+<html lang="en">
 <head>
-<meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<link rel="stylesheet" href="jemdoc.css" type="text/css" />
-<title>Yong Liu @ R&L, NJU-CS</title>
-<style type="text/css">
-BODY {
-	BACKGROUND-COLOR: #ffffff
-}
-.style1 {
-	FONT-SIZE: 16px; FONT-FAMILY: "Times New Roman", Times, serif
-}
-.style2 {
-	FONT-WEIGHT: bold; FONT-SIZE: 16px
-}
-.style7 {
-	FONT-WEIGHT: bold; FONT-SIZE: x-large; FONT-FAMILY: Arial, Helvetica, sans-serif
-}
-.style8 {
-	font-family: "楷体";
-	font-size: 36px;
-}
-.style9 {
-	FONT-SIZE: 18px
-}
-.style12 {
-	FONT-SIZE: 20px
-}
-.style13 {
-	FONT-SIZE: 12px; FONT-FAMILY: Arial, Helvetica, sans-serif
-}
-.style17 {
-	FONT-WEIGHT: bold; FONT-SIZE: 16px; FONT-FAMILY: Geneva, Arial, Helvetica, sans-serif
-}
-.STYLE18 {
-	font-family: “黑体”
-	font-size: 36px;
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yong Liu. Research on efficient language model training, post-training, and inference.">
+  <title>Yong Liu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="publication-filters.js" defer></script>
 </head>
 <body>
-<div id="layout-content">
-<div id="toptitle">
-<h1>Yong Liu @ R&L, NJU-CS</h1>
-</div>
-<table class="imgtable"><tr><td>
-<a href="IMGLINKTARGET"><img src="yong_photo.jpg" alt="Yong Liu" width="322.6px" height="241.9" /></a>&nbsp;</td>
-<td align="left"><span class="style8">刘勇</span><br />
-<span class="style7">Yong Liu (Y. Liu)</span><br />
-MSc<br />
-<a href="https://cs.nju.edu.cn/rl/index.htm">R&L Group</a><br />
-<a href="http://cs.nju.edu.cn/">Department of Computer Science &amp; Technology</a><br />
-<a href="http://www.nju.edu.cn/">Nanjing University</a>, Nanjing 210023, China.<br /></p>
-<p><b>Email</b>: lucasliunju [at] gmail.com<br /></p>
-</td>
-<td valign="top" width="179"><a href="https://cs.nju.edu.cn/rl/index.htm" target="_blank"><img height="85" src="rl-logo.png" width="179" border="0"></a></td>
-<td valign="top" width="100"><a href="http://www.nju.edu.cn/" target="_blank"><img height="120" src="nju_badge.jpg" width="100" border="0"></a></td></tr></table>
-<h2>Latest News</h2>
-<ul>
-<li><p>One paper is accepted by ICLR 2020. </p>
-</li>
-<li><p>Two papers are accepted by AAAI 2020. </p>
-</li>
-<li><p>One paper with Weixun Wang, Tianpei Yang, Jianye Hao, Yujing Hu, Yingfeng Chen, Changjie Fan and Yang Gao is preprint in <a href="https://arxiv.org/pdf/1907.11461.pdf">arXiv</a>.</p>
-</li>
-<li><p>One paper with Weixun Wang, Tianpei Yang, Jianye Hao, Yujing Hu, Yingfeng Chen, Changjie Fan and Yang Gao is preprint in <a href="https://arxiv.org/pdf/1907.11461.pdf">arXiv</a>.</p>
-</li>
-<li><p>One paper with Shaokang Dong, Jiarui Chen, Tianyi Bao and Yang Gao is accepted by <a href="https://www.zte.com.cn/global/about/magazine/zte-communications/">ZTE Communications</a>.</p>
-</li>
-<li><p>One paper with Weixun Wang, Tianpei Yang, Jianye Hao, Yujing Hu, Yingfeng Chen, Changjie Fan and Yang Gao is preprint in <a href="https://arxiv.org/pdf/1909.02790.pdf">arXiv.</a></p>
-</li>
-<li><p>One paper with Yujing Hu, Yang Gao, Yingfeng Chen and Changjie Fan is accepted by <a href="https://www.ijcai19.org">IJCAI 2019</a>.</p>
-</li>
-<li><p>From Dec 1, 2018, Yong is visiting Dr. Yujing Hu's group in <a href="http://fuxi.163.com/">Netease Fuxi AI Lab</a>.</p>
-</li>
-</ul>
-<h2>Short Bio</h2>
-<ul>
-<li><p>Yong received his B.Sc. degree from <a href="http://www.cau.edu.cn/"> China Agricultural University</a>, China in June 2017.</p></li>
-<li><p>After that, he became an M.Sc. student in the R&L Group led by professor <a href="https://cs.nju.edu.cn/gaoyang/">Yang Gao</a> in Nanjing University.</p></li>
-<h2>Main Research Interests</h2>
-<p style="color:#0000FF;font-family:Palatino Linotype"><b>Multi-Agent Systems</b></p>
-<ul>
-<li><p>Yong focuses on <b>simplification of learning process in multi-agent systems</b>, i.e., game abstraction.<br />
-The large number of agents and complex game relationship cause great difficulty for policy learning. Therefore, simplifying the learning process is an important research issue.
-</p>
-</li>
-</ul>
-<p style="color:#0000FF;font-family:Palatino Linotype"><b>Reinforcement Learning</b></p>
-<ul>
-<li><p>Yong focuses on the <b>algorithm framework</b> of reinforcement learning and <b>applications</b>, especially in multi-agent systems.
-Reinforcement learning learn the policy through the feedback from environment, which is a way closer to the human model. I'm really interested in it.
+  <main class="page">
+    <header class="profile">
+      <div class="profile-copy">
+        <h1>Yong Liu</h1>
+        <p>I received my Ph.D. from the <a href="https://www.comp.nus.edu.sg/">National University of Singapore</a>, where I was advised by <a href="https://ai.comp.nus.edu.sg/">Yang You</a>. I also collaborated with UCLA professor <a href="https://web.cs.ucla.edu/~chohsieh/">Cho-Jui Hsieh</a>.</p>
+        <nav class="link-list profile-links" aria-label="Contact and publications"><a href="mailto:liuyong@gatech.edu">Email</a><span class="separator" aria-hidden="true">/</span><a href="https://scholar.google.com/citations?user=2ejuK8UAAAAJ">Google Scholar</a><span class="separator" aria-hidden="true">/</span><a href="https://github.com/sglucas">GitHub</a><span class="separator" aria-hidden="true">/</span><a href="#research">Research</a></nav>
+      </div>
+      <img class="profile-photo" src="assets/yong-liu.jpg" width="959" height="959" alt="Yong Liu">
+    </header>
 
-</p>
-</li>
-</ul>
-<p style="color:#0000FF;font-family:Palatino Linotype"><b>Transfer Learning</b></p>
-<ul>
-<li><p>Yong focuses on the transfer learning in multi-agent systems, especially between <b>environments with different number of agents</b>.
-Policy learning is difficult in large-scale multi-agent systems. We use incremental learning and teansfer learning to solve the problem.
-</p>
-</li>
-</ul>
-<h2>Publications</h2>
-<ul>
-<table class="imgtable"><tr><td>
-<img src="imgs/NSR.png" alt="WSFG" width="300px" height="140px" />&nbsp;</td>
-<td align="left"><ul>
-<li><p><b>Yong Liu</b>, Yujing Hu, Yang Gao, Yingfeng Chen, Changjie Fan. Value Function Transfer for Deep Multi-Agent Reinforcement Learning Based on N-Step Returns. In: Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI'19), Macau, China, 2019. <a href="NSR.pdf">[Paper]</a></p>
-</li>
-<p style="color:#B03A2E;font-family:Palatino Linotype">A novel MDP similarity measure and transfer single-agent knowledge to multi-agent environments.</p>
-</ul>
-</td></tr></table>
-<table class="imgtable"><tr><td>
-<img src="imgs/paperidea.jpg" alt="WSFG" width="300px" height="140px" />&nbsp;</td>
-<td align="left"><ul>
-<li><p><b>Yong Liu</b>, Weixun Wang, Yujing Hu, Jianye Hao, Xingguo Chen, Yang Gao. Multi-Agent Game Abstraction via Graph Attention Neural Network. In: Proceedings of the 34th AAAI Conference on Artificial Intelligence (AAAI'20), New York, USA, 2020. <a href="G2ANet.pdf">[Paper]</a></p>
-</li>
-<p style="color:#B03A2E;font-family:Palatino Linotype">A novel Game Abstraction based on two-stage attention and graph neural network.</p>
-</ul>
-</td></tr></table>
-<table class="imgtable"><tr><td>
-<img src="imgs/ASN.png" alt="WSFG" width="300px" height="120px" />&nbsp;</td>
-<td align="left"><ul>
-<li><p>Weixun wang, Tianpei Yang, <b>Yong Liu</b>, Jianye Hao, Xiaotian Hao, Yujing Hu, Yingfeng Chen, Changjie Fan, Yang Gao. Action Semantics Network: Considering the Effects of Actions in Multiagent Systems. In: International Conference on Learning Representations (ICLR'20), Addis Ababa, Ethiopia, 2020. <a href="ASN.pdf">[Paper]</a></p>
-</li>
-<p style="color:#B03A2E;font-family:Palatino Linotype">We propose a novel network architecture, named Action Semantics Network (ASN), that explicitly representssuch action semantics between agents. ASN characterizes different actions' influence on other agents using neural networks based on the action semantics between agents.</p>
-</ul>
-</td></tr></table>
-<table class="imgtable"><tr><td>
-<img src="imgs/DyAN.png" alt="WSFG" width="300px" height="140px" />&nbsp;</td>
-<td align="left"><ul>
-<li><p>Weixun wang, Tianpei Yang, <b>Yong Liu</b>, Jianye Hao, Xiaotian Hao, Yujing Hu, Yingfeng Chen, Changjie Fan, Yang Gao. From Few to More: Large-scale Dynamic Multiagent Curriculum Learning. In: Proceedings of the 34th AAAI Conference on Artificial Intelligence (AAAI'20), New York, USA, 2020. <a href="DyAN.pdf">[Paper]</a></p>
-</li>
-<p style="color:#B03A2E;font-family:Palatino Linotype">We propose three transfer mechanisms across curricula to accelerate the learning process. Moreover, due to the fact that the state
-dimension varies across curricula, and existing network structures cannot be applied in such a transfer setting. Therefore, we design a novel network structure called Dynamic Agent-number Network (DyAN).</p>
-</ul>
-</td></tr></table>
-<table class="imgtable"><tr><td>
-<img src="imgs/ZTE.png" alt="WSFG" width="300px" height="140px" />&nbsp;</td>
-<td align="left"><ul>
-<li><p>Shaokang Dong, Jiarui Chen, <b>Yong Liu</b>, Tianyi Bao, Yang Gao. Reinforcement Learning from Algorithm Model to Industry Innovation: A Foundation Stone of Future Artificial Intelligence. ZTE Communications (accepted)</p>
-</li>
-<p style="color:#B03A2E;font-family:Palatino Linotype">We introduce the current research progress and application of reinforcement learning.</p>
-</ul>
-</td></tr></table>
-<li><p>Yinghuan Shi, Tiexin Qin, <b>Yong Liu</b>, Jiwen Lu, Yang Gao. Data Augmentation for Small-Scale Data by Learning the Deterministic Policy. arXiv:1910.08343.</p>
-</li>
-<li><p>Zemian Ke, Pan Liu, <b>Yong Liu</b>, Zhibin Li. A Double Deep Q Network-based Variable Speed Limit Control to Reduce Travel Time at Freeway Bottlenecks. submitted to Transportation Research Record.</p>
-</li>
-</ul>
-<h2>Awards & Honors</h2>
-<ul>
-<li><p>Excellent Master Thesis in NJU CS (top 2%), 2020</p>
-</li>
-<li><p>National Scholarship (top 2%), 2019</p>
-</li>
-<li><p>Beijing Excellent Graduates (top 2%), 2017</p>
-</li>
-<li><p>National Scholarship (top 2%), 2016</p>
-</li>
-<li><p>Interdisciplinary Contest In Modeling (ICM), Honorable Mention, 2016</p>
-</li>
-<li><p>Beijing University Physics Experiment Competition, Third Award, 2014</p>
-</li>
-</ul>
+    <section class="list-section" id="news" aria-labelledby="news-heading">
+      <h2 id="news-heading">News</h2>
+      <ul>
+        <li><time class="news-date" datetime="2026-09">Sep 2026</time> · <a href="https://arxiv.org/abs/2510.06627">POME</a> and <a href="https://arxiv.org/abs/2610.11317">DivMoE</a> were accepted to NeurIPS 2026.</li>
+        <li><time class="news-date" datetime="2026-08">Aug 2026</time> · <a href="https://aclanthology.org/2026.findings-emnlp.1492/">BlockBatch</a> was accepted to Findings of EMNLP 2026.</li>
+        <li><time class="news-date" datetime="2026-05">May 2026</time> · <a href="https://proceedings.mlr.press/v306/zhu26aw.html">CAMEL</a> was accepted to ICML 2026.</li>
+        <li><time class="news-date" datetime="2026-01">Jan 2026</time> · <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/a010577f93a8301dada61f0b97cda923-Abstract-Conference.html">FOCUS</a> was accepted to ICLR 2026.</li>
+        <li><time class="news-date" datetime="2025-09">Sep 2025</time> · <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/1e5c2efbddc02c1d971e2f19ccdb07d0-Abstract-Conference.html">Sparse MeZO</a> was accepted to NeurIPS 2025.</li>
+        <li><time class="news-date" datetime="2025-05">May 2025</time> · <a href="https://proceedings.mlr.press/v267/liu25o.html">SeedLoRA</a> and <a href="https://proceedings.mlr.press/v267/luo25u.html">MERIT</a> were accepted to ICML 2025.</li>
+      </ul>
+      <details>
+        <summary>Earlier news</summary>
+        <ul>
+          <li><time class="news-date" datetime="2024-01">Jan 2024</time> · <a href="https://doi.org/10.1145/3589334.3645463">Helen</a> was accepted to WWW 2024.</li>
+          <li><time class="news-date" datetime="2022-09">Sep 2022</time> · One paper was accepted to NeurIPS 2022.</li>
+          <li><time class="news-date" datetime="2022-03">Mar 2022</time> · Two papers were accepted to ICDE 2022 and one to CVPR 2022.</li>
+          <li><time class="news-date" datetime="2022-01">Jan 2022</time> · One paper was accepted to ICLR 2022.</li>
+          <li><time class="news-date" datetime="2021-12">Dec 2021</time> · One paper was accepted to AAAI 2022.</li>
+        </ul>
+      </details>
+    </section>
 
-<h2>Correspondence</h2>
-<p><b>Email</b>:	lucasliunju [at] gmail.com<br />
-Office:	Room 924, Computer Science Building, Xianlin Campus of Nanjing University<br />
-Address: Yong Liu<br />
-&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbspNational Key Laboratory for Novel Software Technology <br />
-&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbspNanjing University, Xianlin Campus Mailbox 603 <br />
-&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp163 Xianlin Avenue, Qixia District, Nanjing 210046, China</p>
-<div id="footer">
-	<div class="foot">
-		<span> Last modified by <a href="index.html#top">Yong Liu</a> on September. 30, 2020. </span>
-	</div>
-</div>
+    <section id="research" aria-labelledby="research-heading">
+      <div class="section-intro">
+        <h2 id="research-heading">Research</h2>
+        <p>I study how to train and run language models more efficiently. My current interests include diffusion language models, speculative decoding, and efficient LLM post-training. My earlier work spans large-batch training, reinforcement learning, and transfer learning in multi-agent systems.</p>
+      </div>
+      <div class="publications" id="publications">
+        <div class="publication-filters" role="group" aria-label="Filter publications by topic" hidden>
+          <button type="button" data-topic="all" aria-controls="publication-list" aria-pressed="true">All</button>
+          <button type="button" data-topic="llm" aria-controls="publication-list" aria-pressed="false">LLM</button>
+          <button type="button" data-topic="optimization" aria-controls="publication-list" aria-pressed="false">Optimization</button>
+          <button type="button" data-topic="multimodal" aria-controls="publication-list" aria-pressed="false">Multimodal</button>
+          <button type="button" data-topic="reinforcement-learning" aria-controls="publication-list" aria-pressed="false">Reinforcement Learning</button>
+          <button type="button" data-topic="other" aria-controls="publication-list" aria-pressed="false">Other</button>
+        </div>
+        <p class="publication-status" role="status"></p>
+        <div class="paper-list" id="publication-list">
+          <article class="paper highlight" data-topics="llm">
+            <figure><img src="assets/papers/pome.png" alt="GSM8K and MATH accuracy at different retained ranks for POME on LLaMA2-7B" loading="eager" decoding="async"></figure>
+            <div>
+              <h3><a href="https://arxiv.org/abs/2510.06627">POME: Post Optimization Model Edit via Muon-style Projection</a></h3>
+              <p class="metadata"><strong>Yong Liu</strong>, Di Fu, Yang Luo, Zirui Zhu, Minhao Cheng, Cho-Jui Hsieh, Yang You</p>
+              <p class="venue"><em>NeurIPS 2026</em></p>
+              <p class="link-list links"><a href="https://arxiv.org/abs/2510.06627">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://github.com/NUS-HPC-AI-Lab/POME">Code</a></p>
+              <p class="summary">Edits the difference between pretrained and fine-tuned LLM checkpoints with a Muon-style projection, without extra data or training.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="llm">
+            <figure><img src="assets/papers/divmoe.webp" alt="DivMoE builds fine-grained experts from domain-specialized models and routes tokens across domains" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://arxiv.org/abs/2610.11317">DivMoE: Fine-Grained MoE Upcycling via Cross-Domain Expert Composition</a></h3>
+              <p class="metadata">Yuxuan Lou, Kai Yang, Geng Zhang, <strong>Yong Liu</strong>, Yang You</p>
+              <p class="venue"><em>NeurIPS 2026</em></p>
+              <p class="link-list links"><a href="https://arxiv.org/abs/2610.11317">arXiv</a></p>
+              <p class="summary">Upcycles dense checkpoints trained on different domains into a fine-grained mixture of experts and routes tokens across domain groups.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="llm">
+            <figure><img src="assets/papers/blockbatch.webp" alt="MBPP accuracy and denoising-step reduction for BlockBatch, Fast-dLLM, and the vanilla baseline" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://aclanthology.org/2026.findings-emnlp.1492/">BlockBatch: Multi-Scale Consensus Decoding for Efficient Diffusion Language Model Inference</a></h3>
+              <p class="metadata">Xiaoyou Wu, Cheng-Jhih Shih, Binfei Ji, <strong>Yong Liu</strong>, Yingyan Celine Lin</p>
+              <p class="venue"><em>Findings of EMNLP 2026</em></p>
+              <p class="link-list links"><a href="https://aclanthology.org/2026.findings-emnlp.1492/">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://github.com/Laurence-Wu/BlockBatch">Code</a><span class="separator" aria-hidden="true">/</span><a href="https://laurence-wu.github.io/projects/blockbatch/blockbatch/">Project</a></p>
+              <p class="summary">Batches diffusion decoding branches with different block sizes and merges their token predictions to reduce denoising steps.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="llm">
+            <figure><img src="assets/papers/camel.webp" alt="RewardBench accuracy versus output tokens for CAMEL at different confidence thresholds" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://proceedings.mlr.press/v306/zhu26aw.html">CAMEL: Confidence-Gated Reflection for Reward Modeling</a></h3>
+              <p class="metadata">Zirui Zhu, Hailun Xu, Yang Luo, <strong>Yong Liu</strong>, Kanchan Sarkar, Kun Xu, Yang You</p>
+              <p class="venue"><em>ICML 2026</em></p>
+              <p class="link-list links"><a href="https://proceedings.mlr.press/v306/zhu26aw.html">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://arxiv.org/abs/2602.20670">arXiv</a></p>
+              <p class="summary">Predicts a preference in one token and triggers reflection only when the reward model is uncertain.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="llm multimodal">
+            <figure><img src="assets/papers/focus.webp" alt="FOCUS first selects video clips and then samples relevant frames within them" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/a010577f93a8301dada61f0b97cda923-Abstract-Conference.html">FOCUS: Efficient Keyframe Selection for Long Video Understanding</a></h3>
+              <p class="metadata">Zirui Zhu, Hailun Xu, Yang Luo, <strong>Yong Liu</strong>, Kanchan Sarkar, Zhenheng Yang, Yang You</p>
+              <p class="venue"><em>ICLR 2026</em></p>
+              <p class="link-list links"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/a010577f93a8301dada61f0b97cda923-Abstract-Conference.html">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://github.com/NUS-HPC-AI-Lab/FOCUS">Code</a></p>
+              <p class="summary">Uses a training-free bandit strategy to select query-relevant video frames under a token budget.</p>
+            </div>
+          </article>
+          <article class="paper highlight" data-topics="llm optimization">
+            <figure><img src="assets/papers/RTE_speedup_v1.png" alt="Sparse MeZO accuracy and runtime comparison on RTE" loading="eager" decoding="async"></figure>
+            <div>
+              <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/1e5c2efbddc02c1d971e2f19ccdb07d0-Abstract-Conference.html">Sparse MeZO: Less Parameters for Better Performance in Zeroth-Order LLM Fine-Tuning</a></h3>
+              <p class="metadata"><strong>Yong Liu</strong>, Zirui Zhu, Chaoyu Gong, Minhao Cheng, Cho-Jui Hsieh, Yang You</p>
+              <p class="venue"><em>NeurIPS 2025</em></p>
+              <p class="link-list links"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/1e5c2efbddc02c1d971e2f19ccdb07d0-Abstract-Conference.html">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://arxiv.org/abs/2402.15751">arXiv</a><span class="separator" aria-hidden="true">/</span><a href="https://github.com/NUS-HPC-AI-Lab/SparseMeZO">Code</a></p>
+              <p class="summary">Applies zeroth-order updates to a selected subset of parameters to make LLM fine-tuning more memory-efficient.</p>
+            </div>
+          </article>
+          <article class="paper highlight" data-topics="llm">
+            <figure><img src="assets/papers/heatmap_cosine.png" alt="Cosine similarity heatmap comparing LoRA adapters" loading="eager" decoding="async"></figure>
+            <div>
+              <h3><a href="https://proceedings.mlr.press/v267/liu25o.html">SeedLoRA: A Fusion Approach to Efficient LLM Fine-Tuning</a></h3>
+              <p class="metadata"><strong>Yong Liu</strong>, Di Fu, Shenggan Cheng, Zirui Zhu, Yang Luo, Minhao Cheng, Cho-Jui Hsieh, Yang You</p>
+              <p class="venue"><em>ICML 2025</em></p>
+              <p class="link-list links"><a href="https://proceedings.mlr.press/v267/liu25o.html">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://icml.cc/virtual/2025/poster/46328">Poster</a></p>
+              <p class="summary">Fuses LoRA adapters trained on the same task with different seeds to combine their complementary strengths on reasoning and code generation.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="llm optimization">
+            <figure><img src="assets/papers/WX20250623-151800.png" alt="MERIT large-batch training results" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://proceedings.mlr.press/v267/luo25u.html">MERIT: Maximum-normalized Element-wise Ratio for Language Model Large-batch Training</a></h3>
+              <p class="metadata">Yang Luo, Zangwei Zheng, Ziheng Qin, Zirui Zhu, <strong>Yong Liu</strong>, Yang You</p>
+              <p class="venue"><em>ICML 2025</em></p>
+              <p class="link-list links"><a href="https://proceedings.mlr.press/v267/luo25u.html">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://github.com/NUS-HPC-AI-Lab/MERIT">Code</a></p>
+              <p class="summary">Scales updates with maximum-normalized element-wise trust ratios to stabilize large-batch language model training.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="optimization">
+            <figure><img src="assets/papers/helen.webp" alt="AUC across seven click-through rate models trained with Adam or Helen on the Taobao dataset" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://doi.org/10.1145/3589334.3645463">Helen: Optimizing CTR Prediction Models with Frequency-wise Hessian Eigenvalue Regularization</a></h3>
+              <p class="metadata">Zirui Zhu, <strong>Yong Liu</strong>, Zangwei Zheng, Huifeng Guo, Yang You</p>
+              <p class="venue"><em>The Web Conference (WWW) 2024</em></p>
+              <p class="link-list links"><a href="https://doi.org/10.1145/3589334.3645463">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://arxiv.org/abs/2403.00798">arXiv</a><span class="separator" aria-hidden="true">/</span><a href="https://github.com/NUS-HPC-AI-Lab/Helen">Code</a></p>
+              <p class="summary">Uses frequency-aware Hessian regularization to improve click-through rate prediction.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="optimization">
+            <figure><img src="assets/papers/cosine_wrn.png" alt="Random sharpness-aware minimization experiment" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/9b79416c0dc4b09feaa169ed5cdd63d4-Abstract-Conference.html">Random Sharpness-Aware Minimization</a></h3>
+              <p class="metadata"><strong>Yong Liu</strong>, Siqi Mai, Minhao Cheng, Xiangning Chen, Cho-Jui Hsieh, Yang You</p>
+              <p class="venue"><em>NeurIPS 2022</em></p>
+              <p class="link-list links"><a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/9b79416c0dc4b09feaa169ed5cdd63d4-Abstract-Conference.html">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://openreview.net/forum?id=htUvh7xPoa">OpenReview</a></p>
+              <p class="summary">Uses random smoothing to estimate local sharpness and improve the inner optimization in SAM.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="optimization">
+            <figure><img src="assets/papers/looksam_VISUAL_v2_00.png" alt="Diagram of the LookSAM update" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://openaccess.thecvf.com/content/CVPR2022/html/Liu_Towards_Efficient_and_Scalable_Sharpness-Aware_Minimization_CVPR_2022_paper.html">Towards Efficient and Scalable Sharpness-Aware Minimization</a></h3>
+              <p class="metadata"><strong>Yong Liu</strong>, Siqi Mai, Xiangning Chen, Cho-Jui Hsieh, Yang You</p>
+              <p class="venue"><em>CVPR 2022</em></p>
+              <p class="link-list links"><a href="https://openaccess.thecvf.com/content/CVPR2022/html/Liu_Towards_Efficient_and_Scalable_Sharpness-Aware_Minimization_CVPR_2022_paper.html">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://arxiv.org/abs/2203.02714">arXiv</a><span class="separator" aria-hidden="true">/</span><a href="https://github.com/yong-6/LookSAM">Code</a></p>
+              <p class="summary">LookSAM periodically recomputes the sharpness-aware direction to reduce the training overhead of SAM.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="other">
+            <figure><img src="assets/papers/evidential-clustering.webp" width="480" height="462" alt="SREC clustering results with detected cluster centers and membership contours" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://doi.org/10.1109/ICDE53745.2022.00203">Self-Reconstructive Evidential Clustering for High-Dimensional Data</a></h3>
+              <p class="metadata">Chaoyu Gong, Yongbin Li, Di Fu, <strong>Yong Liu</strong>, Pei-hong Wang, Yang You</p>
+              <p class="venue"><em>ICDE 2022</em></p>
+              <p class="link-list links"><a href="https://doi.org/10.1109/ICDE53745.2022.00203">Paper</a></p>
+              <p class="summary">Uses self-reconstruction to choose cluster centers and represent uncertain memberships in high-dimensional data.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="other">
+            <figure><img src="assets/papers/evidential-knn.webp" width="480" height="270" alt="Joint evidential K-nearest-neighbor classification selects an adaptive neighborhood and combines its evidence to predict the class" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://doi.org/10.1109/ICDE53745.2022.00204">Joint Evidential K-Nearest Neighbor Classification</a></h3>
+              <p class="metadata">Chaoyu Gong, Yongbin Li, <strong>Yong Liu</strong>, Pei-hong Wang, Yang You</p>
+              <p class="venue"><em>ICDE 2022</em></p>
+              <p class="link-list links"><a href="https://doi.org/10.1109/ICDE53745.2022.00204">Paper</a></p>
+              <p class="summary">Uses evidence theory to jointly learn a per-sample neighborhood size and a distance metric.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="optimization">
+            <figure><img src="assets/papers/main-idea-v1_00.png" alt="Concurrent adversarial learning method diagram" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://arxiv.org/abs/2106.00221">Concurrent Adversarial Learning for Large-Batch Training</a></h3>
+              <p class="metadata"><strong>Yong Liu</strong>, Xiangning Chen, Minhao Cheng, Cho-Jui Hsieh, Yang You</p>
+              <p class="venue"><em>ICLR 2022</em></p>
+              <p class="link-list links"><a href="https://arxiv.org/abs/2106.00221">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://openreview.net/forum?id=rw1mZl_ss3L">OpenReview</a></p>
+              <p class="summary">Introduces adversarial learning into large-batch training to improve generalization at larger batch sizes.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="llm">
+            <figure><img src="assets/papers/Overview_00.png" alt="Architecture overview for Go Wider Instead of Deeper" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://arxiv.org/abs/2107.11817">Go Wider Instead of Deeper</a></h3>
+              <p class="metadata">Fuzhao Xue, Ziji Shi, Futao Wei, Yuxuan Lou, <strong>Yong Liu</strong>, Yang You</p>
+              <p class="venue"><em>AAAI 2022</em></p>
+              <p class="link-list links"><a href="https://arxiv.org/abs/2107.11817">Paper</a></p>
+            </div>
+          </article>
+          <article class="paper" data-topics="other">
+            <figure><img src="assets/papers/fl1.png" alt="Federated learning privacy leakage illustration" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://arxiv.org/abs/2102.13472">A Quantitative Metric For Privacy Leakage in Federated Learning</a></h3>
+              <p class="metadata"><strong>Yong Liu</strong>, Xinghua Zhu, Jianzong Wang, Jing Xiao</p>
+              <p class="venue"><em>ICASSP 2021</em></p>
+              <p class="link-list links"><a href="https://arxiv.org/abs/2102.13472">Paper</a></p>
+            </div>
+          </article>
+          <article class="paper" data-topics="reinforcement-learning">
+            <figure><img src="assets/papers/ASN.png" alt="Action Semantics Network diagram" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://arxiv.org/abs/1907.11461">Action Semantics Network: Considering the Effects of Actions in Multiagent Systems</a></h3>
+              <p class="metadata">Weixun Wang, Tianpei Yang, <strong>Yong Liu</strong>, Jianye Hao, Xiaotian Hao, Yujing Hu, Yingfeng Chen, Changjie Fan, Yang Gao</p>
+              <p class="venue"><em>ICLR 2020</em></p>
+              <p class="link-list links"><a href="https://arxiv.org/abs/1907.11461">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://link.springer.com/article/10.1007/s10458-023-09628-3">Journal version (2023)</a></p>
+              <p class="summary">Models the effects of an agent’s actions on other agents in the environment.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="reinforcement-learning">
+            <figure><img src="assets/papers/paperidea.jpg" alt="Multi-agent game abstraction method diagram" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://doi.org/10.1609/aaai.v34i05.6211">Multi-Agent Game Abstraction via Graph Attention Neural Network</a></h3>
+              <p class="metadata"><strong>Yong Liu</strong>, Weixun Wang, Yujing Hu, Jianye Hao, Xingguo Chen, Yang Gao</p>
+              <p class="venue"><em>AAAI 2020</em></p>
+              <p class="link-list links"><a href="https://doi.org/10.1609/aaai.v34i05.6211">Paper</a></p>
+              <p class="summary">Uses a two-stage attention mechanism to model interactions and simplify multi-agent games.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="reinforcement-learning">
+            <figure><img src="assets/papers/DyAN.png" alt="Dynamic agent-number network diagram" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://doi.org/10.1609/aaai.v34i05.6221">From Few to More: Large-scale Dynamic Multiagent Curriculum Learning</a></h3>
+              <p class="metadata">Weixun Wang, Tianpei Yang, <strong>Yong Liu</strong>, Jianye Hao, Xiaotian Hao, Yujing Hu, Yingfeng Chen, Changjie Fan, Yang Gao</p>
+              <p class="venue"><em>AAAI 2020</em></p>
+              <p class="link-list links"><a href="https://doi.org/10.1609/aaai.v34i05.6221">Paper</a></p>
+              <p class="summary">Transfers policies across curricula with different numbers of agents using a network that handles changing team sizes.</p>
+            </div>
+          </article>
+          <article class="paper" data-topics="reinforcement-learning">
+            <figure><img src="assets/papers/NSR.png" alt="Illustration of n-step value function transfer" loading="lazy" decoding="async"></figure>
+            <div>
+              <h3><a href="https://www.ijcai.org/proceedings/2019/65">Value Function Transfer for Deep Multi-Agent Reinforcement Learning Based on N-Step Returns</a></h3>
+              <p class="metadata"><strong>Yong Liu</strong>, Yujing Hu, Yang Gao, Yingfeng Chen, Changjie Fan</p>
+              <p class="venue"><em>IJCAI 2019</em></p>
+              <p class="link-list links"><a href="https://www.ijcai.org/proceedings/2019/65">Paper</a><span class="separator" aria-hidden="true">/</span><a href="https://www.ijcai.org/proceedings/2019/0065.pdf">PDF</a></p>
+              <p class="summary">Uses an MDP similarity measure to transfer value functions from single-agent to multi-agent environments.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="list-section" id="awards" aria-labelledby="awards-heading">
+      <h2 id="awards-heading">Awards &amp; honors</h2>
+      <ul>
+        <li><a href="assets/jsai-award.jpg">JSAI Outstanding Master’s Thesis Award, Honorable Mention</a></li>
+        <li>Excellent Master’s Thesis, Nanjing University Computer Science, 2020</li>
+        <li>National Scholarship, 2019 and 2016</li>
+        <li>Beijing Excellent Graduates, 2017</li>
+      </ul>
+    </section>
+
+    <footer>Layout adapted from <a href="https://jonbarron.info/">Jon Barron’s homepage</a>.</footer>
+  </main>
 </body>
 </html>
